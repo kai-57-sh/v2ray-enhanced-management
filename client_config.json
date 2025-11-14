@@ -1,0 +1,543 @@
+{
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "port": 1080,
+      "listen": "127.0.0.1",
+      "protocol": "socks",
+      "settings": {
+        "auth": "noauth",
+        "udp": true,
+        "ip": "127.0.0.1"
+      },
+      "sniffing": {
+        "enabled": true,
+        "destOverride": ["http", "tls"]
+      },
+      "tag": "socks-in"
+    },
+    {
+      "port": 8080,
+      "listen": "127.0.0.1",
+      "protocol": "http",
+      "settings": {},
+      "tag": "http-in"
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "hk-main",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "cn2.mlinuu.top",
+            "port": 3503,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "hk-iepl1",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 3504,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "hk-iepl2",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 3503,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "kr-iepl",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 3508,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "us-smart",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 10006,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "us-iepl",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 3505,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "au-node",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 7006,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "jp-iepl1",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 3502,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "jp-iepl2",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "ocean.iepl.mlinuu.top",
+            "port": 3500,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "tw-xj",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "xj-tw-ocean.mlinuu.top",
+            "port": 777,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "sg-iepl",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 3506,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "sg-netflix",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 7002,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "sg-iepl2",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 7003,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "tw-smart",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 10008,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "tw-iepl",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 3507,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "ru-smart",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 10010,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "tr-node",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "oc.462371482.xyz",
+            "port": 3006,
+            "users": [
+              {
+                "id": "0e2e3d3b-1495-3780-87ea-b352bbd8f3db",
+                "alterId": 0,
+                "email": "user@v2ray.com",
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "none"
+      }
+    },
+    {
+      "tag": "direct",
+      "protocol": "freedom",
+      "settings": {}
+    },
+    {
+      "tag": "blocked",
+      "protocol": "blackhole",
+      "settings": {}
+    }
+  ],
+  "routing": {
+    "domainStrategy": "IPOnDemand",
+    "rules": [
+      {
+        "type": "field",
+        "ip": ["geoip:private"],
+        "outboundTag": "blocked"
+      },
+      {
+        "type": "field",
+        "ip": ["geoip:cn"],
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "domain": ["geosite:cn"],
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "domain": [
+          "geosite:google",
+          "geosite:youtube",
+          "geosite:facebook",
+          "geosite:twitter",
+          "geosite:instagram",
+          "geosite:telegram"
+        ],
+        "outboundTag": "us-iepl"
+      },
+      {
+        "type": "field",
+        "domain": [
+          "geosite:netflix",
+          "geosite:hulu",
+          "geosite:hbo",
+          "geosite:disney"
+        ],
+        "outboundTag": "us-iepl"
+      },
+      {
+        "type": "field",
+        "domain": [
+          "geosite:bilibili",
+          "geosite:youku",
+          "geosite:iqiyi"
+        ],
+        "outboundTag": "direct"
+      }
+    ]
+  },
+  "dns": {
+    "servers": [
+      "1.1.1.1",
+      {
+        "address": "114.114.114.114",
+        "port": 53,
+        "domains": ["geosite:cn"]
+      },
+      "8.8.8.8",
+      "localhost"
+    ]
+  },
+  "policy": {
+    "levels": {
+      "0": {
+        "uplinkOnly": 0,
+        "downlinkOnly": 0
+      }
+    },
+    "system": {
+      "statsInboundUplink": false,
+      "statsInboundDownlink": false,
+      "statsOutboundUplink": false,
+      "statsOutboundDownlink": false
+    }
+  }
+}

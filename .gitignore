@@ -1,0 +1,37 @@
+# V2Ray 运行时文件
+*.pid
+*.log
+v2ray.log
+v2ray.pid
+
+# 临时文件
+temp_*.json
+selected_node.txt
+
+# 备份文件
+*.backup
+
+# 配置缓存
+client_config.json.backup
+
+# 测试结果
+/tmp/node_results.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook 检查点
+.ipynb_checkpoints/
+
+# 编辑器临时文件
+*~
+*.swp
+*.swo
+
+# 压缩文件
+*.zip
+*.tar.gz
+
+# 无关文件
+wget-log
